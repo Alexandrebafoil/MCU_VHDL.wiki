@@ -2,7 +2,7 @@
 ([simulation file](https://github.com/Alexandrebafoil/MCU_VHDL/blob/main/MCU_VHDL.srcs/sim_1/new/bram_tb.vhd))\
 ([test file](https://github.com/Alexandrebafoil/MCU_VHDL/blob/main/MCU_VHDL.srcs/sources_1/new/test_bram.vhd))
 
-The FPGA we are using _(Xilinx spartan 7)_ has embedded **Block RAM** that we are going to use (at least on a first time) as the ram of our MCU.
+The FPGA we are using _(Xilinx spartan 7)_ has embedded **Block RAM** that we are going to use (at least to start) as the ram of our MCU.
 
 The Bram component is implementing the use of this bram and the connection to the data bus.
 
