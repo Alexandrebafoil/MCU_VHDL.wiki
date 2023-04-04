@@ -23,3 +23,7 @@ You can use the simulation file or the test file as exemples on how to use the m
 
 The simulation:
 ![image](https://user-images.githubusercontent.com/58341994/229884652-52a6fc01-8cce-40cb-9a3d-75f3d9792be9.png)
+
+The implemented design:
+![image](https://user-images.githubusercontent.com/58341994/229887292-07c5138f-20c7-44ac-b5bd-778f727ad24a.png)
+(You can see here the bram placement)
