@@ -1,5 +1,3 @@
-## Bram module (Block RAM)
-
 ([source file](https://github.com/Alexandrebafoil/MCU_VHDL/blob/main/MCU_VHDL.srcs/sources_1/new/bram.vhd))\
 ([simulation file](https://github.com/Alexandrebafoil/MCU_VHDL/blob/main/MCU_VHDL.srcs/sim_1/new/bram_tb.vhd))\
 ([test file](https://github.com/Alexandrebafoil/MCU_VHDL/blob/main/MCU_VHDL.srcs/sources_1/new/test_bram.vhd))
