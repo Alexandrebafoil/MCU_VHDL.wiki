@@ -17,7 +17,7 @@ and 1 input output :
 * `data_bus` (18 bits bus)     => The data bus from which the data to write is going to be read or to which the data to read is going to be written\
 (TODO)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;^^ yeah I know I'm gonna change that
 
-You can use the simulation file or the test file as exemples on how to use the module.\
+You can use the simulation file or the test file as exemples on how to use the module.
 
 **/!\\**  Take care that the module needs **2 clock cycles** to read data after `read_enable` has been activated so you must not read `data_bus` before nor release the `read_enable` signal nor write something else than `'Z'` (high impedance) to `data_bus`
 
